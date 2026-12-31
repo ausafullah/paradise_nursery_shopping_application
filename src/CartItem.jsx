@@ -60,7 +60,7 @@ const CartItem = () => {
                                 <td>:</td>
                                 <td>
                                     <div className="itemCounterClubbedButtons">
-                                        <button onClick={ () => handleDecrementItemQuantity(index) } className="decrementButton" disabled={ item.quantity <= 1  }>-</button>
+                                        <button onClick={ () => handleDecrementItemQuantity(index) } className="decrementButton" disabled={ item.quantity <= 0 }>-</button>
                                         <div className="item-counter">{item.quantity}</div>
                                         <button onClick={ () => handleIncrementItemQuantity(index) } className="incrementButton">+</button>
                                     </div>

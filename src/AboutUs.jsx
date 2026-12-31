@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useSelector } from "react-redux";
 import background_image from "./assets/background_image.jpg"
 import "./AboutUs.css";
-import Header from "./Header.jsx";
+import Header from "./Header.jsx"; /* https://github.com/ausafullah/paradise_nursery_shopping_application/blob/main/src/Header.jsx */
 import Footer from "./Footer.jsx";
 import ProductList from "./ProductList.jsx";
 import CartItem from "./CartItem.jsx";
