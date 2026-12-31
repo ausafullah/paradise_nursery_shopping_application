@@ -1,0 +1,256 @@
+[
+    {
+        "name": "Money Plant",
+        "scientific name": "Epipremnum aureum",
+        "categories": [
+            "Air Purifying"
+        ],
+        "cost": 349,
+        "image": "/plants/golden-pothos.png"
+    },
+    {
+        "name": "Snake plant",
+        "scientific name": "Dracaena trifasciata",
+        "categories": [
+            "Succulents & Cacti",
+            "Low-Light Tolerant"
+        ],
+        "cost": 499,
+        "image": "/plants/snake-plant.png"
+    },
+    {
+        "name": "Areca palm",
+        "scientific name": "Chrysalidocarpus lutescens",
+        "categories": [
+            "Large Indoor Plants"
+        ],
+        "cost": 299,
+        "image": "/plants/areca-palm.png"
+    },
+    {
+        "name": "Peace lily",
+        "scientific name": "Spathiphyllum spp.",
+        "categories": [
+            "Air Purifying"
+        ],
+        "cost": 449,
+        "image": "/plants/peace-lily.png"
+    },
+    {
+        "name": "Rubber plant",
+        "scientific name": "Ficus elastica",
+        "categories": [
+            "Large Indoor Plants"
+        ],
+        "cost": 449,
+        "image": "/plants/rubber-plant.png"
+    },
+    {
+        "name": "Spider plant",
+        "scientific name": "Chlorophytum comosum",
+        "categories": [
+            "Air Purifying"
+        ],
+        "cost": 699,
+        "image": "/plants/spider-plant.png"
+    },
+    {
+        "name": "Aloe vera",
+        "scientific name": "Aloe vera",
+        "categories": [
+            "Succulents & Cacti"
+        ],
+        "cost": 349,
+        "image": "/plants/aloe-vera.png"
+    },
+    {
+        "name": "ZZ plant",
+        "scientific name": "Zamioculcas zamiifolia",
+        "categories": [
+            "Low-Light Tolerant"
+        ],
+        "cost": 299,
+        "image": "/plants/zz-plant.png"
+    },
+    {
+        "name": "Lucky bamboo",
+        "scientific name": "Dracaena sanderiana",
+        "categories": [
+            "Low-Light Tolerant"
+        ],
+        "cost": 299,
+        "image": "/plants/lucky-bamboo.png"
+    },
+    {
+        "name": "Fiddle-leaf fig",
+        "scientific name": "Ficus lyrata",
+        "categories": [
+            "Large Indoor Plants"
+        ],
+        "cost": 799,
+        "image": "/plants/fiddle-leaf-fig.png"
+    },
+    {
+        "name": "Swiss Cheese Plant",
+        "scientific name": "Monstera deliciosa",
+        "categories": [
+            "Large Indoor Plants"
+        ],
+        "cost": 649,
+        "image": "/plants/monstera.png"
+    },
+    {
+        "name": "English ivy",
+        "scientific name": "Hedera helix",
+        "categories": [
+            "Air Purifying"
+        ],
+        "cost": 599,
+        "image": "/plants/english-ivy.png"
+    },
+    {
+        "name": "Boston fern",
+        "scientific name": "Nephrolepis exaltata ‘Bostoniensis’",
+        "categories": [
+            "Air Purifying"
+        ],
+        "cost": 349,
+        "image": "/plants/boston-fern.png"
+    },
+    {
+        "name": "Chinese Evergreen",
+        "scientific name": "Aglaonema spp.",
+        "categories": [
+            "Air Purifying"
+        ],
+        "cost": 549,
+        "image": "/plants/chinese-evergreen.png"
+    },
+    {
+        "name": "Parlor palm",
+        "scientific name": "Chamaedorea elegans",
+        "categories": [
+            "Low-Light Tolerant"
+        ],
+        "cost": 799,
+        "image": "/plants/parlor-palm.png"
+    },
+    {
+        "name": "Calathea",
+        "scientific name": "Goeppertia spp. (likely)",
+        "categories": [
+            "Decorative Foliage"
+        ],
+        "cost": 599,
+        "image": "/plants/calathea.png"
+    },
+    {
+        "name": "Arrowhead plant",
+        "scientific name": "Syngonium podophyllum (likely)",
+        "categories": [
+            "Low-Light Tolerant"
+        ],
+        "cost": 349,
+        "image": "/plants/arrowhead-plant.png"
+    },
+    {
+        "name": "Baby Rubber Plant",
+        "scientific name": "Peperomia obtusifolia (likely)",
+        "categories": [
+            "Decorative Foliage"
+        ],
+        "cost": 649,
+        "image": "/plants/peperomia.png"
+    },
+    {
+        "name": "Air plant",
+        "scientific name": "Tillandsia spp.",
+        "categories": [
+            "Decorative Foliage"
+        ],
+        "cost": 749,
+        "image": "/plants/air-plant.png"
+    },
+    {
+        "name": "Desert cactus",
+        "scientific name": "Cactaceae (family)",
+        "categories": [
+            "Succulents & Cacti"
+        ],
+        "cost": 499,
+        "image": "/plants/desert-cactus.png"
+    },
+    {
+        "name": "Mixed rosette succulents",
+        "scientific name": "Multiple genera",
+        "categories": [
+            "Succulents & Cacti"
+        ],
+        "cost": 749,
+        "image": "/plants/mixed-rosette-succulents.png"
+    },
+    {
+        "name": "Croton",
+        "scientific name": "Codiaeum variegatum",
+        "categories": [
+            "Decorative Foliage",
+            "Large Indoor Plants"
+        ],
+        "cost": 399,
+        "image": "/plants/croton.png"
+    },
+    {
+        "name": "Philodendron",
+        "scientific name": "Philodendron spp. (poster label)",
+        "categories": [
+            "Low-Light Tolerant"
+        ],
+        "cost": 799,
+        "image": "/plants/philodendron-poster-monstera-like.png"
+    },
+    {
+        "name": "Dragon Tree",
+        "scientific name": "Dracaena reflexa var. angustifolia (likely)",
+        "categories": [
+            "Large Indoor Plants"
+        ],
+        "cost": 549,
+        "image": "/plants/dragon-tree.png"
+    },
+    {
+        "name": "Coleus",
+        "scientific name": "Coleus scutellarioides",
+        "categories": [
+            "Decorative Foliage"
+        ],
+        "cost": 599,
+        "image": "/plants/coleus.png"
+    },
+    {
+        "name": "Jade plant",
+        "scientific name": "Crassula ovata",
+        "categories": [
+            "Succulents & Cacti"
+        ],
+        "cost": 499,
+        "image": "/plants/jade-plant.png"
+    },
+    {
+        "name": "Zebra haworthia",
+        "scientific name": "Haworthiopsis spp. (likely)",
+        "categories": [
+            "Succulents & Cacti"
+        ],
+        "cost": 549,
+        "image": "/plants/zebra-haworthia.png"
+    },
+    {
+        "name": "Bedding geranium",
+        "scientific name": "Pelargonium spp. (likely)",
+        "categories": [
+            "Decorative Foliage"
+        ],
+        "cost": 499,
+        "image": "/plants/bedding-geranium.png"
+    }
+]

@@ -1,0 +1,33 @@
+.container_about_us {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    z-index: 1;
+}
+
+.about_us_content{
+    box-sizing: border-box;
+    width: min(60ch, calc(100% - 2rem));
+    margin-inline: auto;
+    padding: clamp(1rem, 4vw, 2.5rem);
+    border-radius: 1rem;
+    backdrop-filter:blur(20px) brightness(1.2);
+}
+
+.company_name{
+    font-weight: 900;
+    /*color: white;*/
+}
+
+.company_tag_line {
+    /*color: white;*/
+}
+
+.company_description {
+    padding: 12px 0px;
+    text-align: justify;
+}
