@@ -10,10 +10,6 @@ const ProductList = () => {
     
     const plantCategories = ["Air Purifying","Decorative Foliage","Large Indoor Plants","Low-Light Tolerant","Succulents & Cacti"]
 
-    const handleAddToCart = (index) => {
-        dispatch(addItem(index));
-    };
-
     return (
         <div id="product_list_containter">
 
@@ -33,7 +29,7 @@ const ProductList = () => {
                                     <p>{item.name}</p>
                                     <p> ₹{item.cost}</p>
                                     {  item.quantity === 0 ? (
-                                        <button onClick={ () => handleAddToCart(index) }>Add to Cart</button>
+                                        <button onClick={ () => dispatch(addItem(index)) }>Add to Cart</button>
                                     ) : (
                                         <button disabled>Added to Cart</button>
                                     )}
