@@ -6,7 +6,7 @@
             "Air Purifying"
         ],
         "cost": 349,
-        "image": "/plants/golden-pothos.png"
+        "image": "plants/golden-pothos.png"
     },
     {
         "name": "Snake plant",
@@ -16,7 +16,7 @@
             "Low-Light Tolerant"
         ],
         "cost": 499,
-        "image": "/plants/snake-plant.png"
+        "image": "plants/snake-plant.png"
     },
     {
         "name": "Areca palm",
@@ -25,7 +25,7 @@
             "Large Indoor Plants"
         ],
         "cost": 299,
-        "image": "/plants/areca-palm.png"
+        "image": "plants/areca-palm.png"
     },
     {
         "name": "Peace lily",
@@ -34,7 +34,7 @@
             "Air Purifying"
         ],
         "cost": 449,
-        "image": "/plants/peace-lily.png"
+        "image": "plants/peace-lily.png"
     },
     {
         "name": "Rubber plant",
@@ -43,7 +43,7 @@
             "Large Indoor Plants"
         ],
         "cost": 449,
-        "image": "/plants/rubber-plant.png"
+        "image": "plants/rubber-plant.png"
     },
     {
         "name": "Spider plant",
@@ -52,7 +52,7 @@
             "Air Purifying"
         ],
         "cost": 699,
-        "image": "/plants/spider-plant.png"
+        "image": "plants/spider-plant.png"
     },
     {
         "name": "Aloe vera",
@@ -61,7 +61,7 @@
             "Succulents & Cacti"
         ],
         "cost": 349,
-        "image": "/plants/aloe-vera.png"
+        "image": "plants/aloe-vera.png"
     },
     {
         "name": "ZZ plant",
@@ -70,7 +70,7 @@
             "Low-Light Tolerant"
         ],
         "cost": 299,
-        "image": "/plants/zz-plant.png"
+        "image": "plants/zz-plant.png"
     },
     {
         "name": "Lucky bamboo",
@@ -79,7 +79,7 @@
             "Low-Light Tolerant"
         ],
         "cost": 299,
-        "image": "/plants/lucky-bamboo.png"
+        "image": "plants/lucky-bamboo.png"
     },
     {
         "name": "Fiddle-leaf fig",
@@ -88,7 +88,7 @@
             "Large Indoor Plants"
         ],
         "cost": 799,
-        "image": "/plants/fiddle-leaf-fig.png"
+        "image": "plants/fiddle-leaf-fig.png"
     },
     {
         "name": "Swiss Cheese Plant",
@@ -97,7 +97,7 @@
             "Large Indoor Plants"
         ],
         "cost": 649,
-        "image": "/plants/monstera.png"
+        "image": "plants/monstera.png"
     },
     {
         "name": "English ivy",
@@ -106,7 +106,7 @@
             "Air Purifying"
         ],
         "cost": 599,
-        "image": "/plants/english-ivy.png"
+        "image": "plants/english-ivy.png"
     },
     {
         "name": "Boston fern",
@@ -115,7 +115,7 @@
             "Air Purifying"
         ],
         "cost": 349,
-        "image": "/plants/boston-fern.png"
+        "image": "plants/boston-fern.png"
     },
     {
         "name": "Chinese Evergreen",
@@ -124,7 +124,7 @@
             "Air Purifying"
         ],
         "cost": 549,
-        "image": "/plants/chinese-evergreen.png"
+        "image": "plants/chinese-evergreen.png"
     },
     {
         "name": "Parlor palm",
@@ -133,7 +133,7 @@
             "Low-Light Tolerant"
         ],
         "cost": 799,
-        "image": "/plants/parlor-palm.png"
+        "image": "plants/parlor-palm.png"
     },
     {
         "name": "Calathea",
@@ -142,7 +142,7 @@
             "Decorative Foliage"
         ],
         "cost": 599,
-        "image": "/plants/calathea.png"
+        "image": "plants/calathea.png"
     },
     {
         "name": "Arrowhead plant",
@@ -151,7 +151,7 @@
             "Low-Light Tolerant"
         ],
         "cost": 349,
-        "image": "/plants/arrowhead-plant.png"
+        "image": "plants/arrowhead-plant.png"
     },
     {
         "name": "Baby Rubber Plant",
@@ -160,7 +160,7 @@
             "Decorative Foliage"
         ],
         "cost": 649,
-        "image": "/plants/peperomia.png"
+        "image": "plants/peperomia.png"
     },
     {
         "name": "Air plant",
@@ -169,7 +169,7 @@
             "Decorative Foliage"
         ],
         "cost": 749,
-        "image": "/plants/air-plant.png"
+        "image": "plants/air-plant.png"
     },
     {
         "name": "Desert cactus",
@@ -178,7 +178,7 @@
             "Succulents & Cacti"
         ],
         "cost": 499,
-        "image": "/plants/desert-cactus.png"
+        "image": "plants/desert-cactus.png"
     },
     {
         "name": "Mixed rosette succulents",
@@ -187,7 +187,7 @@
             "Succulents & Cacti"
         ],
         "cost": 749,
-        "image": "/plants/mixed-rosette-succulents.png"
+        "image": "plants/mixed-rosette-succulents.png"
     },
     {
         "name": "Croton",
@@ -197,7 +197,7 @@
             "Large Indoor Plants"
         ],
         "cost": 399,
-        "image": "/plants/croton.png"
+        "image": "plants/croton.png"
     },
     {
         "name": "Philodendron",
@@ -206,7 +206,7 @@
             "Low-Light Tolerant"
         ],
         "cost": 799,
-        "image": "/plants/philodendron-poster-monstera-like.png"
+        "image": "plants/philodendron-poster-monstera-like.png"
     },
     {
         "name": "Dragon Tree",
@@ -215,7 +215,7 @@
             "Large Indoor Plants"
         ],
         "cost": 549,
-        "image": "/plants/dragon-tree.png"
+        "image": "plants/dragon-tree.png"
     },
     {
         "name": "Coleus",
@@ -224,7 +224,7 @@
             "Decorative Foliage"
         ],
         "cost": 599,
-        "image": "/plants/coleus.png"
+        "image": "plants/coleus.png"
     },
     {
         "name": "Jade plant",
@@ -233,7 +233,7 @@
             "Succulents & Cacti"
         ],
         "cost": 499,
-        "image": "/plants/jade-plant.png"
+        "image": "plants/jade-plant.png"
     },
     {
         "name": "Zebra haworthia",
@@ -242,7 +242,7 @@
             "Succulents & Cacti"
         ],
         "cost": 549,
-        "image": "/plants/zebra-haworthia.png"
+        "image": "plants/zebra-haworthia.png"
     },
     {
         "name": "Bedding geranium",
@@ -251,6 +251,6 @@
             "Decorative Foliage"
         ],
         "cost": 499,
-        "image": "/plants/bedding-geranium.png"
+        "image": "plants/bedding-geranium.png"
     }
 ]
