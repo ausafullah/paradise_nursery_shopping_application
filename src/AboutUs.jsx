@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { useSelector } from "react-redux";
-import company_info from './company_info.json'
 import background_image from "./assets/background_image.jpg"
 import "./AboutUs.css";
 import Header from "./Header.jsx";
@@ -10,6 +9,17 @@ import CartItem from "./CartItem.jsx";
 
 
 const AboutUs = () => {
+
+    const company_info = {
+        "company_name": "Paradise Nursery",
+        "company_tag_line": "Step Closer to Nature",
+        "company_description": [
+            "We’re a group of friends who love being close to nature and wanted others to experience the warmth of mother nature. That’s what inspired us to open our first Paradise Nursery shop in Nizamabad in 2018. With your love and support, we’ve since grown across Telangana and Marathwada.",
+            "Whether you’re buying your first plant or adding to your collection, we’ll help you find the right plant for your space.",
+            "Click Get Started below to bring home a little token of Mother Nature’s love."
+        ]
+    }
+
 
     const [ showHeader, setShowHeader ] = useState(false);
     const showCartItem = useSelector( (state) => state.cart.showCartItem );

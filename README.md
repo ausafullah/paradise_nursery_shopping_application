@@ -1,3 +1,4 @@
+Project Name : Paradise Nursery Shopping Application
 Hosted at https://ausafullah.github.io/paradise_nursery_shopping_application/
 
 This project was created as a graded assignment for the Coursera course [Developing Front-End Apps with React](https://www.coursera.org/learn/developing-frontend-apps-with-react/home/welcome).
