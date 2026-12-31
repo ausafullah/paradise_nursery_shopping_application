@@ -1,3 +1,5 @@
+Hosted at https://ausafullah.github.io/paradise_nursery_shopping_application/
+
 This project was created as a graded assignment for the Coursera course [Developing Front-End Apps with React](https://www.coursera.org/learn/developing-frontend-apps-with-react/home/welcome).
 Sources for third-party materials are listed in end.
 If you own any material used here and would like it removed, please contact [ausafullah@gmail.com](mailto:ausafullah@gmail.com).
