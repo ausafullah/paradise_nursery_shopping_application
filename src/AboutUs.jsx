@@ -36,7 +36,7 @@ const AboutUs = () => {
 
                     <header className="site-header">
                         <div className="site-brand">
-                            <img className="site-logo" src="/favicon.svg" alt="" />
+                            <img className="site-logo" src="favicon.svg" alt="" />
                             <div>
                                 <div className="company_name">{company_info.company_name}</div>
                                 <div className="company_tag_line">{company_info.company_tag_line}</div>
