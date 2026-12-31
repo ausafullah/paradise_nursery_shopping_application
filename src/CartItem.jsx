@@ -13,13 +13,6 @@ const CartItem = () => {
 
     const totalAmount = cartItems.reduce( (total, item) => total + item.quantity * item.cost, 0 );
 
-    const handleIncrementItemQuantity = (index) => {
-        dispatch(addItem(index));
-    };
-    const handleDecrementItemQuantity = (index) => {
-        dispatch(removeItem(index));
-    };
-
     const handleItemDeletion = (index) => {
         dispatch(deleteCartItem(index));
     };
@@ -60,9 +53,9 @@ const CartItem = () => {
                                 <td>:</td>
                                 <td>
                                     <div className="itemCounterClubbedButtons">
-                                        <button onClick={ () => handleDecrementItemQuantity(index) } className="decrementButton" disabled={ item.quantity <= 0 }>-</button>
+                                        <button onClick={ () => dispatch(removeItem(index)) } className="decrementButton" disabled={ item.quantity <= 0 }>-</button>
                                         <div className="item-counter">{item.quantity}</div>
-                                        <button onClick={ () => handleIncrementItemQuantity(index) } className="incrementButton">+</button>
+                                        <button onClick={ () => dispatch(addItem(index)) } className="incrementButton">+</button>
                                     </div>
                                 </td>
                             </tr>
