@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { incrementItemQuantity, decrementItemQuantity, toggleCartItem, deleteCartItem } from "./CartSlice";
+import { addItem, removeItem, toggleCartItem, deleteCartItem } from "./CartSlice";
 
 import "./CartItem.css";
 
@@ -14,10 +14,10 @@ const CartItem = () => {
     const totalAmount = cartItems.reduce( (total, item) => total + item.quantity * item.cost, 0 );
 
     const handleIncrementItemQuantity = (index) => {
-        dispatch(incrementItemQuantity(index));
+        dispatch(addItem(index));
     };
     const handleDecrementItemQuantity = (index) => {
-        dispatch(decrementItemQuantity(index));
+        dispatch(removeItem(index));
     };
 
     const handleItemDeletion = (index) => {
@@ -46,7 +46,7 @@ const CartItem = () => {
             { cartItems.map( (item, index) => {
                 if (item.quantity <= 0) return null;
                 return (
-                    <div key={index} className="item_tile">
+                    <div key={index} className={`item_tile ${item.name}`}>
                         <img src={item.image} alt={item.name} />
                         <p>{item.name}</p>
                         <table>

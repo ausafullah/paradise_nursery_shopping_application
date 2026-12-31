@@ -44,7 +44,7 @@ export const CartSlice = createSlice({
         deleteCartItem: deleteCartItemReducer,
         addItem: incrementItemQuantityReducer,
         removeItem: decrementItemQuantityReducer,
-        newQuantity: updateQuantityReducer,
+        updateQuantity: updateQuantityReducer,
     },
 });
 

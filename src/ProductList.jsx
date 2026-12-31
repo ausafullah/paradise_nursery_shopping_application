@@ -1,5 +1,5 @@
 import { useSelector, useDispatch } from "react-redux";
-import { incrementItemQuantity } from "./CartSlice";
+import { addItem } from "./CartSlice";
 
 import "./ProductList.css";
 
@@ -11,7 +11,7 @@ const ProductList = () => {
     const plantCategories = ["Air Purifying","Decorative Foliage","Large Indoor Plants","Low-Light Tolerant","Succulents & Cacti"]
 
     const handleAddToCart = (index) => {
-        dispatch(incrementItemQuantity(index));
+        dispatch(addItem(index));
     };
 
     return (
@@ -28,7 +28,7 @@ const ProductList = () => {
                             if (!item.categories.includes(category)) return null;
 
                             return (
-                                <div key={index} className="item_tile">
+                                <div key={index} className={`item_tile ${item.name}`}>
                                     <img src={item.image} alt={item.name} />
                                     <p>{item.name}</p>
                                     <p> ₹{item.cost}</p>
