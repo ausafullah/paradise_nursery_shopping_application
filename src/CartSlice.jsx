@@ -26,6 +26,13 @@ const deleteCartItemReducer = (state, action) => {
     }
 };
 
+const updateQuantity = (state, action, newQuantity) => {
+    const { payload: index } = action;
+    if (state.items[index]) {
+        state.items[index].quantity = newQuantity;
+    }
+};
+
 export const CartSlice = createSlice({
     name: 'cart',
     initialState: {
@@ -35,11 +42,11 @@ export const CartSlice = createSlice({
     reducers: {
         toggleCartItem: toggleCartItemReducer,
         deleteCartItem: deleteCartItemReducer,
-        incrementItemQuantity: incrementItemQuantityReducer,
-        decrementItemQuantity: decrementItemQuantityReducer,
+        addItem: incrementItemQuantityReducer,
+        removeItem: decrementItemQuantityReducer,
     },
 });
 
-export const { toggleCartItem, deleteCartItem, incrementItemQuantity, decrementItemQuantity } = CartSlice.actions;
+export const { toggleCartItem, deleteCartItem, addItem, removeItem, updateQuantity } = CartSlice.actions;
 
 export default CartSlice.reducer;
