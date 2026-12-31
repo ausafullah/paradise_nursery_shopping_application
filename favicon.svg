@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Two green leaves in a terracotta pot</title>
+  <path fill="none" stroke="#267346" stroke-width="4" stroke-linecap="round" d="M31 42Q30 30 39 21M32 37Q27 31 20 27"/>
+  <path fill="#238453" d="M32 29C29 14 40 5 57 4C56 21 47 33 32 29Z"/>
+  <path fill="#78AF41" d="M29 33C17 35 9 28 6 16C19 15 29 21 29 33Z"/>
+  <path fill="#B85838" d="M15 41H49L45 57Q44 61 40 61H24Q20 61 19 57Z"/>
+  <rect x="12" y="38" width="40" height="8" rx="3" fill="#E4895E"/>
+</svg>
