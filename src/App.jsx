@@ -11,7 +11,7 @@ function App() {
         <div className="app_layout">
             <div className="display_none">
                 <h1>Welcome To Paradise Nursery</h1>
-                <button id="button_get_started" onClick={ () => setShowHeader(true) }>Get Started</button>
+                <button id="button_get_started" onClick={ () => setShowProductListingPage(true) }>Get Started</button>
                 { showProductListingPage ? <ProductList/> : "" }
             </div>
             <AboutUs/>
